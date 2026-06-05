@@ -1,0 +1,228 @@
+.studentPanel {
+  background-color: black;
+  width: auto;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.studentPanelHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 25px;
+  background-color: #1f2937;
+  border-bottom: 1px solid white;
+}
+.panelHeaderLeft {
+  height: auto;
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+.panelHeaderLeft p {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #111827;
+  border: 1px solid #374151;
+  color: #d1d5db;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.panelHeaderLeft p:hover {
+  border-color: #3b82f6;
+  transform: translateY(-2px);
+}
+.panelHeaderLeft p span {
+  color: white;
+  font-weight: 700;
+  font-size: 16px;
+}
+.runButton {
+  background-color: blue;
+  border: 2px solid #0e28f174;
+  height: 2.5vw;
+  width: 90px;
+  display: flex;
+  color: white;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  border-radius: 8px;
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  cursor: pointer;
+  gap: 10px;
+}
+.runButton:hover {
+  background-color: rgb(10, 10, 153);
+}
+.panelHeaderRight {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.iconLogOut {
+  font-size: 22px;
+  color: white;
+  cursor: pointer;
+}
+.iconRun {
+  font-size: 22px;
+}
+.main {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+  height: 100%;
+}
+.editorSide {
+  width: 50%;
+  border-right: 1px solid #1f2937;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+.terminalSide {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+.editor {
+  height: 34px;
+  border-bottom: 1px solid #1f2937;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 14px;
+  color: #9ca3af;
+  background: #111827;
+  width: auto;
+  font-size: 14px;
+}
+textarea {
+  flex: 1;
+  background: #000;
+  color: white;
+  border: none;
+  outline: none;
+  resize: none;
+  padding: 18px;
+  font-size: 16px;
+  line-height: 1.6;
+  height: 100%;
+  width: 100%;
+  overflow: auto;
+}
+.terminal {
+  flex: 1;
+  background: #000;
+  padding: 18px;
+  overflow: auto;
+}
+.terminal pre {
+  white-space: pre-wrap;
+  word-break: break-word;
+  margin: 0;
+}
+.terminal h3 {
+  color: #3b82f6;
+  margin-bottom: 10px;
+}
+.time {
+  color: #6b7280;
+  margin-top: 12px;
+}
+.clearButton {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #1f2937;
+  border: 1px solid #374151;
+  color: #d1d5db;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.sectionHeader {
+  height: 34px;
+  border-bottom: 1px solid #1f2937;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 14px;
+  color: #9ca3af;
+  background: #111827;
+  font-size: 14px;
+}
+.lineNumbers {
+  color: #6b7280;
+  padding: 18px 10px;
+  text-align: left;
+  user-select: none;
+  font-size: 16px;
+  line-height: 1.6;
+  border-right: 1px solid #1f2937;
+  overflow: hidden;
+}
+.editorWrapper {
+  display: flex;
+  height: 100%;
+  overflow: hidden;
+}
+@media (max-width: 1024px) {
+  .panelHeaderLeft {
+    flex-wrap: wrap;
+    height: auto;
+  }
+  .iconRun {
+    font-size: 18px;
+  }
+  .runButton {
+    height: 40px;
+    width: 100%;
+    justify-content: center;
+  }
+  .main {
+    flex-direction: column;
+  }
+  .editorSide,
+  .terminalSide {
+    width: 100%;
+    height: 50%;
+  }
+}
+@media (max-width: 600px) {
+  .studentPanelHeader {
+    flex-direction: row;
+  }
+  .panelHeaderLeft {
+    flex-direction: column;
+  }
+  .runButton {
+    width: 100%;
+    height: 40px;
+    justify-content: center;
+  }
+  .editorSide,
+  .terminalSide {
+    width: 100%;
+    height: 50%;
+  }
+  textarea {
+    font-size: 14px;
+    padding: 12px;
+  }
+  .terminal {
+    padding: 12px;
+  }
+}
